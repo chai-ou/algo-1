@@ -1,0 +1,29 @@
+ALGORITHM search
+VAR
+    sentence : STRING
+    i , wc ,vc, lengthC : INTEGER
+BEGIN
+
+    write("Write your sentence")
+    read(sentence)
+
+    wc := 0
+    vc := 0
+    lengthC := 1
+
+    WHILE (sentence[lengthC] != ".") DO
+
+        IF (sentence[lengthC] == " ") THEN
+            wc := wc + 1
+        ELSE_IF (sentence[lengthC] = "a" OR sentence[lengthC] = "e" OR sentence[lengthC] = "i" OR sentence[lengthC] = "o" OR sentence[lengthC] = "u" OR sentence[lengthC] = "y") THEN
+            vc := vc + 1
+        END_IF
+
+        lengthC := lengthC + 1
+    END_WHILE
+
+    write("The length of the sentence is : ",lengthC - 1)
+    write("The numeber of words in the sentence is : ",wc)
+    write("The numeber of vowels in the sentence is : ",vc)
+
+END
